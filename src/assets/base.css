@@ -1,0 +1,70 @@
+:root {
+  --lp-c-white: #ffffff;
+  --lp-c-black: #000000;
+  --lp-c-primary: #38b6ff; /* Sky Blue */
+  --lp-c-secondary: #1d4ed8; /* Navy Blue */
+  --lp-c-accent-cyan: #9be3ff;
+  --lp-c-accent-coral: #ff7a38;
+  --lp-c-accent-lightgray: #f5f5f5;
+  --lp-c-accent-darkgray: #333333;
+  --lp-c-accent-gold: #ffd166;
+
+  --lp-c-text-light: var(--lp-c-black);
+  --lp-c-text-dark: var(--lp-c-white);
+
+  --lp-c-background: var(--lp-c-white);
+  --lp-c-background-dark: var(--lp-c-black);
+  --lp-c-border-light: rgba(60, 60, 60, 0.2);
+  --lp-c-border-dark: rgba(255, 255, 255, 0.2);
+}
+
+:root {
+  --color-background: var(--lp-c-background);
+  --color-background-soft: var(--lp-c-accent-lightgray);
+  --color-border: var(--lp-c-border-light);
+  --color-heading: var(--lp-c-text-light);
+  --color-text: var(--lp-c-text-light);
+  --section-gap: 160px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: var(--lp-c-background-dark);
+    --color-background-soft: var(--lp-c-accent-darkgray);
+    --color-border: var(--lp-c-border-dark);
+    --color-heading: var(--lp-c-text-dark);
+    --color-text: var(--lp-c-text-dark);
+  }
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  overflow: auto;
+}
+
+.container {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  overflow: visible;
+}
+
+.navbar,
+.nav-links.nav-open {
+  max-width: 100%;
+  width: 100%;
+  overflow: visible;
+}
